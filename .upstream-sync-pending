@@ -1,0 +1,7 @@
+upstream_tag: v2026.12.27
+status: conflict
+created: 2027-01-02T06:46:59Z
+
+This file was created by the upstream-release-sync workflow.
+The merge of upstream tag v2026.12.27 into main produced conflicts.
+Resolve them, delete this file, and push to this branch.
